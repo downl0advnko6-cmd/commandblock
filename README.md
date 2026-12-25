@@ -1,2 +1,2 @@
 # Raw
-All the commands are here
+Raw command for anyone dont want to download
