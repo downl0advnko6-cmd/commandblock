@@ -1,2 +1,2 @@
 # Raw
-Raw commandto copy for anyone dont want to download
+Raw command to copy for anyone dont want to download
